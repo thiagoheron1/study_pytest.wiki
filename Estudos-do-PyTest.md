@@ -1,21 +1,22 @@
 # PyTest
 
-from pytest import mark
-
-### 1 - Sumário
-
 ---
 
-![images_wiki/Screenshot_from_2021-06-28_22-37-55.png](images_wiki/Screenshot_from_2021-06-28_22-37-55.png)
+- **Este tutorial segue este vídeo do Canal do** [Eduardo Mendes - Pytest: Uma introdução - Live de Python #167
+](https://www.youtube.com/watch?v=MjQCvJmc31A)
 
-![images_wiki/Screenshot_from_2021-06-28_22-38-20.png](images_wiki/Screenshot_from_2021-06-28_22-38-20.png)
+
+
+### 1- Livros recomendados:
+
+![](https://github.com/thiagoheron1/study_pytest/blob/main/images_wiki/Screenshot_from_2021-06-28_22-37-55.png)
+![](https://github.com/thiagoheron1/study_pytest/blob/main/images_wiki/Screenshot_from_2021-06-28_22-38-20.png)
 
 ### 2 - Introdução
 
 ---
 
 - O PyTest é um Framework em Python dedicado a testes, é uma alternativa mais "pythonica" ao unittest. Além disso, há diversos plugins, com + de 300 disponíveis.
-- Este tutorial segue os vídeos do [Eduardo Mendes](https://www.youtube.com/watch?v=MjQCvJmc31A)
 
 **Nomenclatura**
 
@@ -206,10 +207,10 @@ from pytest import fixture
 
 ---
 
+![](https://github.com/thiagoheron1/study_pytest/blob/main/images_wiki/Screenshot_from_2021-06-29_12-30-43.png)
+
 - O Factory Boy é uma forma de usar o faker para gerar objetos com dados "fakes", evitando criar milhares de fixtures semelhantes.
 
 ```python
 pipenv install factory_boy
 ```
-
-![images_wiki/Screenshot_from_2021-06-29_12-30-43.png](images_wiki/Screenshot_from_2021-06-29_12-30-43.png)
