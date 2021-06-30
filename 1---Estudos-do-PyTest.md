@@ -2,7 +2,7 @@
 
 ---
 
-- **Este tutorial segue este vídeo do Canal do** [Eduardo Mendes - Pytest: Uma introdução - Live de Python #167
+- **Este segue o vídeo do Canal do** [Eduardo Mendes - Pytest: Uma introdução - Live de Python #167
 ](https://www.youtube.com/watch?v=MjQCvJmc31A)
 
 
